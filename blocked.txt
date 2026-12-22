@@ -1,2 +1,3 @@
 Dynatoi blocked copies
 # Test versions of the game that have ended, one code a line.
+beta-TEST
